@@ -1,0 +1,35 @@
+{
+  "CREDIT_PARTY": {
+    "Credit/Id": "account",
+    "Credit/BIC": "bic",
+    "Credit/Name": "name"
+  },
+  "BENEFICIARY": {
+    "Credit/Name": "name",
+    "Credit/Address1": "address"
+  },
+  "ACCOUNT_MAPPING": {
+    "Credit/Id": "account"
+  },
+  "BIC_INVALID": {
+    "Credit/BIC": "bic"
+  },
+  "METHOD_MISSING": {
+    "Txn/MethodofPayment": "method"
+  },
+  "MANDATORY_ADDRESS": {
+    "Credit/Address1": "address"
+  },
+  "ROUTING": {
+    "Credit/BIC": "bic"
+  },
+  "DATE_CHARGE": {
+    "Txn/ValueDate": "date",
+    "Txn/DetailsOfCharge": "charge"
+  },
+  "MULTIPLE": {
+    "Credit/Id": "account",
+    "Credit/BIC": "bic",
+    "Txn/MethodofPayment": "method"
+  }
+}

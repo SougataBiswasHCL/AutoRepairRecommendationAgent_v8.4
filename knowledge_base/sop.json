@@ -1,0 +1,8 @@
+{
+  "steps": [
+    "Retrieve historical cases",
+    "Resolve exact reference",
+    "Apply allowed operations",
+    "Review candidate"
+  ]
+}

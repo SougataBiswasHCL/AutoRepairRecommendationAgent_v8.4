@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<MTMERACAMESSAGE>
+  <PAYMENT>
+    <Txn>
+      <CPACommonKey Value="261222P3OP150101" />
+      <MTStatus Value="25" />
+      <TxnReference Value="03PR261222150101" />
+      <PayTypeSelection Value="BKP" />
+      <SourceSystemID Value="OTR" />
+      <EntryDate Value="20261222" />
+      <BusinessDate Value="20261222" />
+      <BeneRef Value="DEMO-PMTINF-CN101" />
+      <SenderRef Value="DEMO-SEND-CN101" />
+      <Amount Value="275000" />
+      <CurrencyCode Value="EUR" />
+      <ValueDate Value="20261222" />
+      <MethodofPayment Value="BKP" />
+      <CableFormat Value="OTH" />
+      <CableMsgType Value="pain.001.001.03" />
+      <BaseAMountValue Value="275000" />
+      <SourceType Value="ISO" />
+      <SourceSubType Value="PRI" />
+      <DetailsOfCharge Value="SHA" />
+      <DetailsOfChargeInstructed Value="SHA" />
+      <RemitterInfo Value="SYNTHETIC Cross_Nostro_Not_Permitted" />
+      <PaymentValueDate Value="" />
+      <BookingDate Value="20261222" />
+      <ExecutionDate Value="20261222" />
+      <PreCharge Value="N" />
+      <PSDIndicator Value="2" />
+      <PSDDBRole Value="ORG" />
+      <BankTransferInd Value="N" />
+      <IS_BEN_PSD Value="YES" />
+    </Txn>
+    <InstructionCodes>
+      <InstructionCode Code="URGP" value="" order="0" />
+      <InstructionCode Code="SDVA" value="" order="1" />
+      <InstructionCode Code="URGPRI" value="" order="2" />
+    </InstructionCodes>
+    <ProductCodes />
+    <Credit>
+      <Id value="DEMO-CREDIT-CN101EUR" />
+      <IdType value="AC" />
+      <PaymentIdType value="V" />
+      <PaymentId value="DEMO-CREDIT-CN101EUR" />
+      <Name value="SAMPLE EURO SUPPLIER" />
+      <ValueDate value="20261222" />
+      <Address1 value="MASKED NAMEADDR2" />
+      <Address2 value="MASKED NAMEADDR3" />
+      <Address3 value="MASKED NAMEADDR4" />
+      <Amount value="275000" />
+      <CurrencyCode value="EUR" />
+      <FundsType value="VT" />
+      <CreditSegment value="110" />
+      <PartyStatus value="N" />
+      <OurCorrespondentFlag value="N" />
+      <PartyRepository value="CDR" />
+      <FundsReleaseIndicator value="Y" />
+      <BIC value="DEUTLULLXXX" />
+      <LegalEntity value="03" />
+    </Credit>
+    <Debit>
+      <Id value="DEMO-DEBIT-CN101EUR" />
+      <IdType value="AC" />
+      <PaymentIdType value="V" />
+      <PaymentId value="NOSTRO-VERIFIED-CN101" />
+      <Name value="SAMPLE EURO TRADING AG" />
+      <ValueDate value="20261222" />
+      <Address1 value="MASKED NAMEADDR1" />
+      <Address2 value="MASKED NAMEADDR2" />
+      <Address3 value="MASKED NAMEADDR3" />
+      <Amount value="275000" />
+      <CurrencyCode value="EUR" />
+      <FundsType value="VT" />
+      <ChargeCode value="**" />
+      <CreditSegment value="110" />
+      <PartyStatus value="N" />
+      <OurCorrespondentFlag value="N" />
+      <PartyRepository value="PDR" />
+      <FundsReleaseIndicator value="Y" />
+      <LegalEntity value="03" />
+    </Debit>
+    <Remitter>
+      <Name value="SAMPLE EURO TRADING AG" />
+      <BIC value="DEUTDEFFXXX" />
+    </Remitter>
+    <Originators>
+      <Originator Order="0">
+        <Id value="DEMO-DEBIT-CN101EUR" />
+        <IdType value="AA" />
+        <Name value="SAMPLE EURO TRADING AG" />
+        <IndividualName value="DE59200112222222" />
+      </Originator>
+      <Originator Order="1">
+        <Id value="DEMO-BANK-Cross_No" />
+        <IdType value="OA" />
+        <Name value="SAMPLE EURO TRADING AG" />
+        <Address1 value="DEUTSCHE BANK AG FILIALE FRANKFURT" />
+        <Address2 value="ROSEMARKET 18/22" />
+        <Address3 value="GERMANY" />
+        <BIC value="DEUTDEFFXXX" />
+        <IndividualName value="//BL5007001" />
+      </Originator>
+    </Originators>
+    <Beneficiaries>
+      <Beneficiary Order="0">
+        <Id value="DEMO-CREDIT-CN101EUR" />
+        <IdType value="AA" />
+        <Name value="SAMPLE EURO SUPPLIER" />
+        <PartyStatus value="N" />
+        <QualifiedInd value="N" />
+      </Beneficiary>
+    </Beneficiaries>
+    <SenderCorrespondent />
+    <ReceiverCorrespondent />
+    <AuditLogs>
+      <Log Code="Meraca" CredatedBy="DemoOperator" Date="2026-12-22 15:32:00" Description="Approved after permitted Nostro was verified against authorized reference data (synthetic demo outcome)" Event="OUTBOUND APPROVE" Value="" Order="0" />
+      <Log Code="Meraca" CredatedBy="DemoOperator" Date="2026-12-22 15:25:00" Description="Nostro selection reviewed and accepted for operator-controlled repair" Event="OUTBOUND REPAIR" Value="" Order="1" />
+      <Log Code="Meraca" CredatedBy="DemoOperator" Date="2026-12-22 15:24:00" Description="DEBIT NOSTRO CHANGED TO NOSTRO-VERIFIED-CN101 (FROM NOSTRO-UNPERMITTED-CN101)" Event="ACCOUNT" Value="" Order="2" />
+    </AuditLogs>
+    <CreditSprs />
+    <DebitSprs />
+  </PAYMENT>
+</MTMERACAMESSAGE>

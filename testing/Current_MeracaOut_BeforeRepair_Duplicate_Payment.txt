@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<MTMERACAMESSAGE>
+  <PAYMENT>
+    <Debit>
+      <Address2 value="MASKED NAMEADDR2" />
+      <Amount value="89500" />
+      <PaymentId value="DEMO-DEBIT-DP202GBP" />
+      <PaymentIdType value="V" />
+      <CurrencyCode value="GBP" />
+      <LegalEntity value="03" />
+      <Id value="DEMO-DEBIT-DP202GBP" />
+      <IdType value="AC" />
+      <Name value="SAMPLE UK HOLDINGS LTD" />
+      <Address1 value="MASKED NAMEADDR1" />
+    </Debit>
+    <Remitter>
+      <Name value="SAMPLE UK HOLDINGS LTD" />
+    </Remitter>
+    <Originators>
+      <Originator Order="0">
+        <Id value="DEMO-DEBIT-DP202GBP" />
+        <IdType value="AC" />
+        <Name value="SAMPLE UK HOLDINGS LTD" />
+      </Originator>
+      <Originator Order="1">
+        <Id value="DEMO-BANK-Duplicat" />
+        <IdType value="BL" />
+        <Name value="SAMPLE UK HOLDINGS LTD" />
+        <Address1 value="ROSEMARKET 18/22" />
+        <Address2 value="60254 Frankfurt" />
+        <Address3 value="GERMANY" />
+        <BIC value="DEUTDEFFXXX" />
+      </Originator>
+    </Originators>
+    <Txn>
+      <MTStatus value="15" />
+      <Amount Value="89500" />
+      <BaseAmountValue Value="89500" />
+      <DetailsOfCharge Value="SHA" />
+      <EntryDate Value="20261223" />
+      <BankTransferInd Value="N" />
+      <CPACommonKey Value="DEMO-KEY-001" />
+      <STPProcessed Value="15 - Duplicate Payment" />
+      <BeneRef Value="DEMO-PMTINF-DP202" />
+      <SenderRef Value="DEMO-SEND-DP202" />
+      <ValueDate Value="20261223" />
+      <SourceType Value="ISO" />
+      <SourceSubType Value="PRI" />
+      <RemitterInfo Value="SYNTHETIC Duplicate_Payment" />
+      <SenderToReceiverInfo Value="" />
+      <PaymentValueDate Value="" />
+      <PreCharge Value="N" />
+      <ExecutionDate Value="20261223" />
+      <PSDIndicator Value="2" />
+      <DetailsOfChargeInstructed Value="SHA" />
+      <TransactionReference Value="DEMO-NEW-001" />
+      <CableMsgType Value="pain.001.001.03" />
+      <CableFormat Value="OTH" />
+      <CurrencyCode Value="GBP" />
+    </Txn>
+    <InstructionCodes>
+      <InstructionCode Code="URGP" value="" order="0" />
+      <InstructionCode Code="SDVA" value="" order="1" />
+      <InstructionCode Code="URGPRI" value="" order="2" />
+    </InstructionCodes>
+    <Credit>
+      <Id value="DEMO-CREDIT-DP202GBP" />
+      <IdType value="AC" />
+      <Name value="SAMPLE UK SERVICES LTD" />
+      <Amount value="89500" />
+      <FundsType value="VT" />
+      <OurCorrespondentFlag value="N" />
+      <PaymentId value="DEMO-CREDIT-DP202GBP" />
+      <ValueDate value="20261223" />
+      <CurrencyCode value="GBP" />
+    </Credit>
+    <AuditLogs>
+      <Log Code="ISO20022Gateway" CredatedBy="DemoGateway" Date="2026-12-23 12:45:20" Description="ISO20022 Gateway Message Received" Event="MESSAGE_RECEIVED" Value="" Order="1" />
+      <Log Code="QualityCheck" CredatedBy="DemoGateway" Date="2026-12-23 12:45:21" Description="Customer Error: Code DP01, FieldDuplicatePaymentCheck" Event="EXTERNAL_QUALITY_CHECK_FAILED" Value="" Order="2" />
+      <Log Code="QualityCheck" CredatedBy="DemoGateway" Date="2026-12-23 12:45:22" Description="Full Error: Code DP01, FieldDuplicatePaymentCheck; Duplicate Payment" Event="EXTERNAL_QUALITY_CHECK_FAILED" Value="" Order="3" />
+      <Log Code="ProcessPayment" CredatedBy="DemoGateway" Date="2026-12-23 12:45:23" Description="ER : Duplicate Payment" Event="PAYMENT_EXCEPTION" Value="" Order="4" />
+    </AuditLogs>
+    <FXParameter>
+      <FX_Fixed_Side_Indicator value="D" />
+    </FXParameter>
+  </PAYMENT>
+  <GMAIN>
+    <TEXT><![CDATA[<Document xmlns="urn:iso:std:iso:20022:tech:xsd:pain.001.001.03"><CstmrCdtTrfInitn><GrpHdr><MsgId>DEMO-DEMO-NEW-001</MsgId><CreDtTm>2026-12-23</CreDtTm><NbOfTxs>1</NbOfTxs><CtrlSum>89500</CtrlSum><InitgPty><Nm>SAMPLE UK HOLDINGS LTD</Nm></InitgPty></GrpHdr><PmtInf><PmtInfId>DEMO-PMTINF-DP202</PmtInfId><PmtMtd>TRF</PmtMtd><NbOfTxs>1</NbOfTxs><CtrlSum>89500</CtrlSum><ReqdExctnDt>2026-12-23</ReqdExctnDt><Dbtr><Nm>SAMPLE UK HOLDINGS LTD</Nm></Dbtr><DbtrAcct><Id><Othr><Id>DEMO-DEBIT-DP202GBP</Id></Othr></Id></DbtrAcct><CdtTrfTxInf><PmtId><InstrId>DEMO-SEND-DP202</InstrId><EndToEndId>DEMO-PMTINF-DP202</EndToEndId></PmtId><Amt><InstdAmt Ccy="GBP">89500</InstdAmt></Amt><Cdtr><Nm>SAMPLE UK SERVICES LTD</Nm></Cdtr><CdtrAcct><Id><Othr><Id>DEMO-CREDIT-DP202GBP</Id></Othr></Id></CdtrAcct><RmtInf><Ustrd>SYNTHETIC Duplicate Payment</Ustrd></RmtInf></CdtTrfTxInf></PmtInf></CstmrCdtTrfInitn></Document>]]></TEXT>
+  </GMAIN>
+</MTMERACAMESSAGE>

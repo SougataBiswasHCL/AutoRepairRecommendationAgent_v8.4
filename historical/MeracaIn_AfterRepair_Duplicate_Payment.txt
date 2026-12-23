@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<MTMERACAMESSAGE>
+  <PAYMENT>
+    <Txn>
+      <CPACommonKey Value="261223P3OP150202" />
+      <MTStatus Value="25" />
+      <TxnReference Value="03PR261223150202" />
+      <PayTypeSelection Value="INV" />
+      <SourceSystemID Value="OTR" />
+      <EntryDate Value="20261223" />
+      <BusinessDate Value="20261223" />
+      <BeneRef Value="DEMO-PMTINF-DP202" />
+      <SenderRef Value="DEMO-SEND-DP202" />
+      <Amount Value="89500" />
+      <CurrencyCode Value="GBP" />
+      <ValueDate Value="20261223" />
+      <MethodofPayment Value="INV" />
+      <CableFormat Value="OTH" />
+      <CableMsgType Value="pain.001.001.03" />
+      <BaseAMountValue Value="89500" />
+      <SourceType Value="ISO" />
+      <SourceSubType Value="PRI" />
+      <DetailsOfCharge Value="SHA" />
+      <DetailsOfChargeInstructed Value="SHA" />
+      <RemitterInfo Value="SYNTHETIC Duplicate_Payment" />
+      <PaymentValueDate Value="" />
+      <BookingDate Value="20261223" />
+      <ExecutionDate Value="20261223" />
+      <PreCharge Value="N" />
+      <PSDIndicator Value="2" />
+      <PSDDBRole Value="ORG" />
+      <BankTransferInd Value="N" />
+      <IS_BEN_PSD Value="YES" />
+    </Txn>
+    <InstructionCodes>
+      <InstructionCode Code="URGP" value="" order="0" />
+      <InstructionCode Code="SDVA" value="" order="1" />
+      <InstructionCode Code="URGPRI" value="" order="2" />
+    </InstructionCodes>
+    <ProductCodes />
+    <Credit>
+      <Id value="DEMO-CREDIT-DP202GBP" />
+      <IdType value="AC" />
+      <PaymentIdType value="V" />
+      <PaymentId value="DEMO-CREDIT-DP202GBP" />
+      <Name value="SAMPLE UK SERVICES LTD" />
+      <ValueDate value="20261223" />
+      <Address1 value="MASKED NAMEADDR2" />
+      <Address2 value="MASKED NAMEADDR3" />
+      <Address3 value="MASKED NAMEADDR4" />
+      <Amount value="89500" />
+      <CurrencyCode value="GBP" />
+      <FundsType value="VT" />
+      <CreditSegment value="110" />
+      <PartyStatus value="N" />
+      <OurCorrespondentFlag value="N" />
+      <PartyRepository value="CDR" />
+      <FundsReleaseIndicator value="Y" />
+      <BIC value="DEUTLULLXXX" />
+      <LegalEntity value="03" />
+    </Credit>
+    <Debit>
+      <Id value="DEMO-DEBIT-DP202GBP" />
+      <IdType value="AC" />
+      <PaymentIdType value="V" />
+      <PaymentId value="DEMO-DEBIT-DP202GBP" />
+      <Name value="SAMPLE UK HOLDINGS LTD" />
+      <ValueDate value="20261223" />
+      <Address1 value="MASKED NAMEADDR1" />
+      <Address2 value="MASKED NAMEADDR2" />
+      <Address3 value="MASKED NAMEADDR3" />
+      <Amount value="89500" />
+      <CurrencyCode value="GBP" />
+      <FundsType value="VT" />
+      <ChargeCode value="**" />
+      <CreditSegment value="110" />
+      <PartyStatus value="N" />
+      <OurCorrespondentFlag value="N" />
+      <PartyRepository value="PDR" />
+      <FundsReleaseIndicator value="Y" />
+      <LegalEntity value="03" />
+    </Debit>
+    <Remitter>
+      <Name value="SAMPLE UK HOLDINGS LTD" />
+      <BIC value="DEUTDEFFXXX" />
+    </Remitter>
+    <Originators>
+      <Originator Order="0">
+        <Id value="DEMO-DEBIT-DP202GBP" />
+        <IdType value="AA" />
+        <Name value="SAMPLE UK HOLDINGS LTD" />
+        <IndividualName value="DE59200112222222" />
+      </Originator>
+      <Originator Order="1">
+        <Id value="DEMO-BANK-Duplicat" />
+        <IdType value="OA" />
+        <Name value="SAMPLE UK HOLDINGS LTD" />
+        <Address1 value="DEUTSCHE BANK AG FILIALE FRANKFURT" />
+        <Address2 value="ROSEMARKET 18/22" />
+        <Address3 value="GERMANY" />
+        <BIC value="DEUTDEFFXXX" />
+        <IndividualName value="//BL5007001" />
+      </Originator>
+    </Originators>
+    <Beneficiaries>
+      <Beneficiary Order="0">
+        <Id value="DEMO-CREDIT-DP202GBP" />
+        <IdType value="AA" />
+        <Name value="SAMPLE UK SERVICES LTD" />
+        <PartyStatus value="N" />
+        <QualifiedInd value="N" />
+      </Beneficiary>
+    </Beneficiaries>
+    <SenderCorrespondent />
+    <ReceiverCorrespondent />
+    <AuditLogs>
+      <Log Code="Meraca" CredatedBy="DemoOperator" Date="2026-12-23 15:32:00" Description="Confirmed duplicate candidate; payment referred for investigation, no payment-field repair performed" Event="OUTBOUND INVESTIGATION" Value="" Order="0" />
+      <Log Code="Meraca" CredatedBy="DemoOperator" Date="2026-12-23 15:25:00" Description="Matched existing payment fingerprint; no account/amount change authorized" Event="DUPLICATE CHECK" Value="" Order="1" />
+    </AuditLogs>
+    <CreditSprs />
+    <DebitSprs />
+  </PAYMENT>
+</MTMERACAMESSAGE>

@@ -1,0 +1,13 @@
+{
+  "mode": "auto",
+  "model": "gemini-2.5-flash",
+  "location": "global",
+  "top_k": 3,
+  "ollama_model": "qwen2.5:3b",
+  "ollama_url": "http://127.0.0.1:11434",
+  "allow_cloud": true,
+  "project": "",
+  "timeout": 120,
+  "cloud_data_scope": "authorized synthetic demo only",
+  "feedback_db": "feedback.sqlite"
+}

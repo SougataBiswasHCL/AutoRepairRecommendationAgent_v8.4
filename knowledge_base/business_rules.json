@@ -1,0 +1,10 @@
+{
+  "scope": "Synthetic only",
+  "protected": [
+    "amount",
+    "currency",
+    "transaction reference",
+    "status"
+  ],
+  "BKP": "Demo eligibility only"
+}
